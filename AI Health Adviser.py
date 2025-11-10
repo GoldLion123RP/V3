@@ -1,7 +1,7 @@
 print("=== Smart Health Adviser ===")
 print("Common symptoms: fever, cough, cold, headache, rash, sneezing, breathing problem, body pain, chills")
 print("-------------------------------------------------------------------")
- 
+
 symptoms = input("Enter your main symptoms (comma separated): ").strip().lower()
  
 print("\n--- Health Advice ---")
