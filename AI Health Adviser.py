@@ -5,7 +5,7 @@ print("-------------------------------------------------------------------")
 symptoms = input("Enter your main symptoms (comma separated): ").strip().lower()
  
 print("\n--- Health Advice ---")
- 
+
 # Cold
 if "cold" in symptoms or "sneeze" in symptoms:
     print("\n☃ You might have a Common Cold.")
